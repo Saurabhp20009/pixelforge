@@ -1,0 +1,16 @@
+# Ignore compiled output
+/build/
+/dist/
+
+# Ignore dependencies
+/node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore environment variables
+.env
+
+# Ignore editor-specific files
+.vscode/
+.idea/
